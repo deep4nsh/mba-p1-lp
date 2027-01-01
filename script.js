@@ -731,7 +731,7 @@ const sectionObserver = new IntersectionObserver(entries => {
     }
   }
 }, { threshold: 0.2 });
-['results', 'faculty', 'classes', 'curriculum', 'find-fit', 'batches', 'guidance'].forEach(id => {
+['results', 'faculty', 'classes', 'find-fit', 'batches', 'guidance'].forEach(id => {
   const el = document.getElementById(id);
   if (el) sectionObserver.observe(el);
 });
